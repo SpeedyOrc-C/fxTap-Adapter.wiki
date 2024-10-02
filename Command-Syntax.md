@@ -1,5 +1,3 @@
-# Command Syntax
-
 Note: *The actual name of executable depends on the operating system and the version.*
 
 ```sh
