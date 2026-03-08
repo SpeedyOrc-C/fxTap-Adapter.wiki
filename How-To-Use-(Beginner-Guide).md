@@ -10,9 +10,8 @@ For other cases, you have to [run a command](Command%20Syntax) in the SHELL.
 
 # Renaming
 
-Please edit the converted beatmap so that it **doesn't contain any special characters**,
-and with a **maximum length of 8 characters**.
+Please edit the converted beatmap so that it **doesn't contain any special characters**, and the number of characters **doesn't exceed 8** excluding `.fxt`. Also, the file name must ends with extension `.fxt`.
 
 You must follow this rule otherwise you won't be able to use it on your calculator.
 
-e.g. `WELUVLAM.fxt` is a good name.
+e.g. `BadApple.fxt` is a good name, while `烂苹果.fxt`, `Bad Apple.fxt` and `BadApple` are not.
